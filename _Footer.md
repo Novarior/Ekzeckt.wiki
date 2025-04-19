@@ -6,8 +6,7 @@
 - [Discussions](https://github.com/yourusername/yourrepo/discussions)
 
 ## 📋 Мета-информация
-- 📅 Последнее обновление: [Дата] ---
-🔄 Last updated: April 2025
+- 🔄 Last updated: April 2025
 - 👤 Поддерживается: [Команда/Автор]
 - 📝 Версия: [x.x.x]
 
