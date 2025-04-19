@@ -4,4 +4,4 @@
 
 ## What need a know
 - We are not responsible for user modifications and their content.
-- By installing user modifications, you agree that you understand that you have installed them yourself and understand their content
+- By installing user modifications, you agree that you have installed them yourself and understand their content
