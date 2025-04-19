@@ -6,7 +6,7 @@
 ## 📋 Meta-information
 - 🔄 Last updated: [April 2025]
 - 👤 Maintained by: [Novarior]
-- 📝 Version: [0.0.10]
+- 📝 Version: [0.0.10](Changelog)
 
 ---
 <div align="center">
