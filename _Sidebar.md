@@ -1,7 +1,7 @@
 <p align="center">
-    <a href="https://www.sfml-dev.org">
-        <img src="https://www.sfml-dev.org/images/logo.png" width="300" alt="SFML logo"><br>
-        <em>Simple and Fast Multimedia Library</em>
+    <a href="https://github.com/Novarior/Ekzeckt">
+        <img src="https://github.com/Novarior/Ekzeckt/blob/main/metadata/ico.png" width="300" alt="Ekzeckt logo"><br>
+        <em>Ekzeckt the game</em>
     </a>
 </p>
 
