@@ -1,16 +1,16 @@
 ---
 
-## 📌 Полезные ссылки
-- [GitHub Repository](https://github.com/yourusername/yourrepo)
-- [Issues](https://github.com/yourusername/yourrepo/issues)
+## 📌 Useful links
+- [GitHub Repository](https://github.com/Novarior/Ekzeckt/issues)
+- [Issues](https://github.com/Novarior/Ekzeckt/issues)
 - [Discussions](https://github.com/yourusername/yourrepo/discussions)
 
-## 📋 Мета-информация
-- 🔄 Last updated: 
-- 👤 Поддерживается: [Novarior]
-- 📝 Версия: [x.x.x]
+## 📋 Meta-information
+- 🔄 Last updated: [April 2025]
+- 👤 Maintained by: [Novarior]
+- 📝 Version: [0.0.10]
 
 ---
 <div align="center">
-© 2024 Ekzeckt Project. Доступно под лицензией MIT.
+© 2024 Ekzeckt Project. Available under MIT license.
 </div>
