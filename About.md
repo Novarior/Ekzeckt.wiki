@@ -29,3 +29,5 @@ We welcome any contributions to the project's development! For more information 
 
 ---
 [← Back to Home](Home)
+---
+🔄 Last updated: April 2025

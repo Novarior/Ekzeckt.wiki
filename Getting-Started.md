@@ -21,3 +21,5 @@
    ```bash
    ./mySFML_trash
    ```
+   ---
+🔄 Last updated: April 2025
