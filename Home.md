@@ -1,5 +1,23 @@
-<body>   
-Welcome to the "Ekzeckt" wiki!
-in next time I did this page better
+# Welcome to Ekzeckt Wiki
 
-<body/>
+## 📚 Navigation
+
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Documentation](Documentation)
+- [Contributing](Contributing)
+- [FAQ](FAQ)
+
+## 🚀 About Ekzeckt
+
+Краткое описание вашего проекта здесь...
+
+## 📑 Quick Links
+
+- [Installation Guide](Installation)
+- [API Reference](API-Reference)
+- [Examples](Examples)
+- [Changelog](Changelog)
+
+---
+🔄 Last updated: April 2025
