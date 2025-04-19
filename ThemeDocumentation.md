@@ -60,10 +60,10 @@ basic button have
         "transperent":{
             "name": "transperent",     //name of style
             "text": {
-                "idle": [0, 0, 0, 0]    // white текст
+                "idle": [255, 255, 255, 255]    // white текст
             },
             "background": {
-                "idle": [0, 0, 0, 255]  // black background
+                "idle": [0, 0, 0, 255]  // transperent background
             }
         }
     }
