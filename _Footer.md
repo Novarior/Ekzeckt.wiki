@@ -1,7 +1,7 @@
 ## 📌 Useful links
 - [GitHub Repository](https://github.com/Novarior/Ekzeckt)
 - [Issues](https://github.com/Novarior/Ekzeckt/issues)
-- [Discussions](t.me/Novarior_git)
+- [Discussions](https://t.me/Novarior_git)
 
 ## 📋 Meta-information
 - 🔄 Last updated: [April 2025]
