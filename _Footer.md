@@ -6,7 +6,7 @@
 - [Discussions](https://github.com/yourusername/yourrepo/discussions)
 
 ## 📋 Мета-информация
-- 🔄 Last updated: mmmm
+- 🔄 Last updated: 
 - 👤 Поддерживается: [Команда/Автор]
 - 📝 Версия: [x.x.x]
 
