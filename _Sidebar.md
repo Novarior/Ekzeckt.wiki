@@ -7,4 +7,5 @@
 
 # 📚 Navigation on "Ekzeckt"
 
-- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Documentation](Documentation)

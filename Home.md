@@ -9,7 +9,7 @@ also serves as a project business card
 ## 📚 Navigation
 
 - [Home](Home)
-- [About Ekzeckt](About)
+
 - [Getting Started](Getting-Started)
 - [Documentation](Documentation)
 
@@ -20,6 +20,7 @@ also serves as a project business card
 ## 📑 Quick Links
 
 - [Installation Guide](Installation)
+- [About Ekzeckt](About)
 - [API Reference](API-Reference)
 - [Examples](Examples)
 - [Changelog](Changelog)

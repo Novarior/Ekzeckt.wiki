@@ -12,5 +12,5 @@
 
 ---
 <div align="center">
-© 2024 Ekzeckt Project. Available under MIT license.
+© 2025 Ekzeckt Project. Available under MIT license.
 </div>
