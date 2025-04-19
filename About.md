@@ -6,7 +6,7 @@ Ekzeckt - это небольшой учебный проэкт [для само
 
 ## ✨ "не"Ключевые особенности
 
-- **Эксклюзивность**: Времмено но данный проект целиком и полностю поддерживается на [MacOS] с использованием [CMake, SFML, MacOSX framework].
+- **Эксклюзивность**: Времмено но данный проект целиком и полностю поддерживается на [MacOS] с использованием [CMake](https://cmake.org), [SFML](https://www.sfml-dev.org), [MacOSX framework](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemFrameworks/SystemFrameworks.html).
 - **Высокая производительность**: Проэкт оптимизирован под использование на [MacOS] (времмено)
 - **Гибкость**: Хорошо расширяемая архитектура кода и API
 - **Активная разработка**: и активная поддержка данного проекта
