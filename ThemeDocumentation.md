@@ -58,6 +58,7 @@ basic button have
 {
     "button_style": {
         "transperent":{
+            "name": "transperent",     //name of style
             "text": {
                 "idle": [0, 0, 0, 0]    // white текст
             },
@@ -81,10 +82,10 @@ basic button have
 ## recomendations for files
 ```
 styles/
-├── default.json     # Базовые стили
-├── dark.json        # Темная тема
-├── light.json       # Светлая тема
-└── custom/          # Пользовательские стили
-    ├── theme1.json
-    └── theme2.json
+├── style.json       # main style file
+├── dark.json        # dark theme of style
+├── light.json       # light theme of style
+└── custom/          # custon styles
+    ├── theme1.json  # custom theme 1
+    └── theme2.json  # custom theme 2
 ```
