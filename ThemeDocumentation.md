@@ -61,11 +61,15 @@ basic button have
       "name": "transperent",     //name of style
       "colors": {
         "text": {
-          "idle": [255, 255, 255, 255]    // white текст
+          "idle": [255, 255, 255, 255]    // white text
         },
         "background": {
           "idle": [0, 0, 0, 0]  // transperent background
-        }
+        },
+        "outline": {
+          "idle": [0, 0, 0, 0] // transperent outline
+        },
+       "outline_thickness" : -1
       }
     }
   }
@@ -78,8 +82,8 @@ basic button have
 - `outline_thickness = 0`  - no outline
 - `outline_thickness = 1`  - 1px outline outside
 ### font
-- 'default' -  use default font included in game
-- 'name_font' - use custom font included in appfolder/mods/fonts
+- `default` -  use default font included in game
+- `name_font` - use custom font included in appfolder/mods/fonts
 
 ## types of Buttons
 1. **default** - Standard button
