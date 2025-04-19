@@ -56,17 +56,19 @@ basic button have
 
 ```json
 {
-    "button_style": {
-        "transperent":{
-            "name": "transperent",     //name of style
-            "text": {
-                "idle": [255, 255, 255, 255]    // white текст
-            },
-            "background": {
-                "idle": [0, 0, 0, 255]  // transperent background
-            }
-        }
+ "button_style": {
+  "transperent":{
+   "name": "transperent",     //name of style
+   "colors": {
+    "text": {
+     "idle": [255, 255, 255, 255]    // white текст
+    },
+    "background": {
+     "idle": [0, 0, 0, 255]  // transperent background
     }
+   }
+  }
+ }
 }
 ```
 ## special 
