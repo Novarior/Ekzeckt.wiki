@@ -74,12 +74,26 @@ basic button have
 ## special 
 ### outline_thickness
 - `outline_thickness` - thickness of outline (default = -1)
-- -1 = 1px outline inside
-- 0 = no outline
-- 1 = 1px outline outside
+- `outline_thickness = -1` - 1px outline inside
+- `outline_thickness = 0`  - no outline
+- `outline_thickness = 1`  - 1px outline outside
 ### font
 - 'default' -  use default font included in game
 - 'name_font' - use custom font included in appfolder/mods/fonts
+
+## types of Buttons
+1. **default** - Standard button
+2. **apply** - Confirm button (green)
+3. **cancel** - Cancel button (red)
+4. **dropdown** - Dropdown list (also a button)
+5. **delete** - Delete button (very red)
+6. **slot** - Inventory slot
+7. **tab** - Tab button
+8. **hide_btn** - Hide button
+9. **selector** - Select button
+10. **pause** - Pause button
+11. **editor** - Editor button
+12. **tool** - Tool button
 
 ## recomendations for files
 ```
