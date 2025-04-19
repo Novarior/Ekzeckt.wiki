@@ -3,11 +3,11 @@
 
 ```json
 {
-    "components": {            /// root for all
+ "components": {            /// root for all
         "default": {},         /// default (null obj)
         "button_style": {},    /// button style
         "slider_style":{},     /// slider style
-        "checkbox_style":{}.   /// checkbox style
+        "checkbox_style":{}   /// checkbox style
 }
 ```
 basic button have 
