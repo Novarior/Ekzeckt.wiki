@@ -6,7 +6,7 @@ Ekzeckt is a small educational project [for self-learning C++]. This project is 
 
 ## ✨ "non"Key Features
 
-- **Exclusivity**: Temporarily, this project is fully supported on [MacOS] using [CMake](https://cmake.org), [SFML](https://www.sfml-dev.org), [MacOSX framework](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemFrameworks/SystemFrameworks.html).
+- **Exclusivity**: Temporarily, this project is fully supported on [MacOS] using [CMake](https://cmake.org), [SFML](https://github.com/SFML/SFML), [MacOSX framework](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemFrameworks/SystemFrameworks.html).
 - **High Performance**: The project is optimized for use on [MacOS] (temporarily)
 - **Flexibility**: Well-expandable code architecture and API
 - **Active Development**: and active support of this project

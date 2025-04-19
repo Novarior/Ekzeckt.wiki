@@ -2,8 +2,8 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Novarior/mySFML_trash.git
-   cd mySFML_trash
+   git clone https://github.com/Novarior/Ekzeckt.git
+   cd Ekzeckt
    ```
 
 2. Configure the project using CMake:
@@ -19,7 +19,7 @@
 
 4. Run the executable (adjust the path if needed):
    ```bash
-   ./mySFML_trash
+   ./Ekzeckt
    ```
    ---
 
