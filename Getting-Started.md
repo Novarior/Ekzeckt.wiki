@@ -27,12 +27,9 @@
 2. When you first run the application, it will ask for access to the "Documents" directive, as well as access to read the keyboard
 3. Enjoy the game!
 ---
-<div >align="center">
-    <a href="
-🛠️ Troubleshooting
+
 If you encounter any problems, please refer to the [Troubleshooting](Troubleshooting) section.
 For more information about the game mechanics, check the [Documentation](Documentation) section.
-">
-</div>
+
 ---
 - 🔄 Last updated: [April 2025]
