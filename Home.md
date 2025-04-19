@@ -18,5 +18,5 @@
 - [Examples](Examples)
 - [Changelog](Changelog)
 
----
-🔄 Last updated: 1233123123
+
+- 🔄 Last updated: 1233123123
