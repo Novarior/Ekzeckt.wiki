@@ -1,7 +1,7 @@
 ---
 
 ## 📌 Useful links
-- [GitHub Repository](https://github.com/Novarior/Ekzeckt/issues)
+- [GitHub Repository](https://github.com/Novarior/Ekzeckt)
 - [Issues](https://github.com/Novarior/Ekzeckt/issues)
 - [Discussions](https://github.com/yourusername/yourrepo/discussions)
 
