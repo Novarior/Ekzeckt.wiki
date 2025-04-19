@@ -2,7 +2,7 @@
  all GUI elements support "style" (some like a css)
 
 ```json
-{ ###
+{
     "components": {                /// root for all
         "default": {},          /// default (null obj)
         "button_style": {},     /// button style
