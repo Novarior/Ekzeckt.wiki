@@ -2,7 +2,7 @@
 
 ## 🎯 What is Ekzeckt?
 
-Ekzeckt is a small educational project [for self-learning C++]. This project is created entirely in [C++] and aims for cross-platform support, providing other developers with a way to [learn basic game mechanics].
+Ekzeckt is a small educational project for self-learning C++. This project is created entirely in C++ and aims for cross-platform support, providing other developers with a way to learn basic game mechanics.
 
 ## ✨ "non"Key Features
 
