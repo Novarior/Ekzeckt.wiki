@@ -17,7 +17,6 @@ also serves as a project business card
 
 ## 📑 Quick Links
 
-- [Installation Guide](Installation)
 - [About Ekzeckt](About)
 - [API Reference](API-Reference)
 - [Examples](Examples)

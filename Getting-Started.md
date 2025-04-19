@@ -1,23 +1,29 @@
 # ⚙️ Installation
 
-1. Clone the repository:
+1. first of all you need a package installer the [Brew](https://brew.sh)
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+2. Clone the repository and its dependencies
    ```bash
    git clone https://github.com/Novarior/Ekzeckt.git
+   brew install https://github.com/nlohmann/json
+   brew install https://github.com/SFML/SFML
    cd Ekzeckt
    ```
 
-2. Configure the project using CMake:
+3. Configure the project using CMake:
    ```bash
    mkdir build && cd build
    cmake .. -DCMAKE_BUILD_TYPE=Release
    ```
 
-3. Build the project:
+4. Build the project:
    ```bash
    cmake --build .
    ```
 
-4. Run the executable (adjust the path if needed):
+5. Run the executable (adjust the path if needed):
    ```bash
    ./Ekzeckt
    ```
