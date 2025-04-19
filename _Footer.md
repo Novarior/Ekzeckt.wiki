@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Installation
 
 1. Clone the repository:
@@ -21,3 +22,5 @@
    ```bash
    ./mySFML_trash
    ```
+=======
+>>>>>>> 7144ca6 (s)
