@@ -32,4 +32,5 @@ If you encounter any problems, please refer to the [Troubleshooting](Troubleshoo
 For more information about the game mechanics, check the [Documentation](Documentation) section.
 
 ---
+[← Back to Home](Home)
 - 🔄 Last updated: [April 2025]
