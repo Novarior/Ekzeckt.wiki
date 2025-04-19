@@ -3,6 +3,7 @@
 ## 📚 Navigation
 
 - [Home](Home)
+- [About Ekzeckt](About)
 - [Getting Started](Getting-Started)
 - [Documentation](Documentation)
 
