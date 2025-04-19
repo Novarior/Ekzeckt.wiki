@@ -1,30 +1,31 @@
-# О проекте Ekzeckt
+# About Ekzeckt Project
 
-## 🎯 Что такое Ekzeckt?
+## 🎯 What is Ekzeckt?
 
-Ekzeckt - это небольшой учебный проэкт [для самостоятельного изучения С++]. Данный проект создан целиком и польностю на [С++] и нацелен на кроссплатформенную поддержку, предоставляя другим разработчикам способ [изучения базовых игровых механик].
+Ekzeckt is a small educational project [for self-learning C++]. This project is created entirely in [C++] and aims for cross-platform support, providing other developers with a way to [learn basic game mechanics].
 
-## ✨ "не"Ключевые особенности
+## ✨ "non"Key Features
 
-- **Эксклюзивность**: Времмено но данный проект целиком и полностю поддерживается на [MacOS] с использованием [CMake](https://cmake.org), [SFML](https://www.sfml-dev.org), [MacOSX framework](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemFrameworks/SystemFrameworks.html).
-- **Высокая производительность**: Проэкт оптимизирован под использование на [MacOS] (времмено)
-- **Гибкость**: Хорошо расширяемая архитектура кода и API
-- **Активная разработка**: и активная поддержка данного проекта
-- **Документация**: в разработке
-## 👥 Команда
+- **Exclusivity**: Temporarily, this project is fully supported on [MacOS] using [CMake](https://cmake.org), [SFML](https://www.sfml-dev.org), [MacOSX framework](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemFrameworks/SystemFrameworks.html).
+- **High Performance**: The project is optimized for use on [MacOS] (temporarily)
+- **Flexibility**: Well-expandable code architecture and API
+- **Active Development**: and active support of this project
+- **Documentation**: in development
 
-Проект поддерживается автором энтузиастом [Novarior](https://github.com/Novarior) на open-source основе. Мы всегда открыты для новых контрибьюторов!
+## 👥 Team
 
-## 📜 История
+The project is maintained by the enthusiast author [Novarior](https://github.com/Novarior) on an open-source basis. We are always open to new contributors!
 
-Ekzeckt начал свое развитие в [2020] с целью [попробовать свои силы в GameDev]. 
-С тех пор проект прошел через множество изменений и улучшений, включая [добавление новых функций], [оптимизацию производительности] и [расширение документации].
-В 2023 году мы решили сделать проект open-source, чтобы привлечь больше разработчиков и улучшить его функциональность.
-С тех пор мы захватились данным проэктом и продолжаем его развивать.
+## 📜 History
 
-## 🤝 Сотрудничество
+Ekzeckt began its development in [2020] with the goal of [trying out GameDev]. 
+Since then, the project has gone through many changes and improvements, including [adding new features], [performance optimization], and [documentation expansion].
+In 2023, we decided to make the project open-source to attract more developers and improve its functionality.
+Since then, we've become captivated by this project and continue to develop it.
 
-Мы приветствуем любой вклад в развитие проекта! Подробнее о том, как присоединиться к разработке, читайте в разделе [Contributing](Contributing).
+## 🤝 Collaboration
+
+We welcome any contributions to the project's development! For more information on how to join the development, please read the [Contributing](Contributing) section.
 
 ---
-[← Назад на главную](Home)
+[← Back to Home](Home)
