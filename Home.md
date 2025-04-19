@@ -8,7 +8,6 @@ also serves as a project business card
 
 ## 📚 Navigation
 
-- [Home](Home)
 - [Getting Started](Getting-Started)
 - [Documentation](Documentation)
 

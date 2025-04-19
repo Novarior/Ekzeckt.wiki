@@ -1,6 +1,6 @@
-# Installation
+# ⚙️ Installation
 
-1. Clone the repository:
+[1.](1️⃣) Clone the repository:
    ```bash
    git clone https://github.com/Novarior/Ekzeckt.git
    cd Ekzeckt
@@ -22,6 +22,6 @@
    ./Ekzeckt
    ```
    ---
-
+#
 ---
 - 🔄 Last updated: [April 2025]
