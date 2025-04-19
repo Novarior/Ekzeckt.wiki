@@ -1,5 +1,3 @@
-# Welcome to Ekzeckt Wiki
-
-## 📚 Navigation
+# 📚 Navigation on "Ekzeckt"
 
 - [Home](Home)
